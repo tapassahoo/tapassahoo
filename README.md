@@ -5,6 +5,11 @@
 🔬 Assistant Professor (Chemistry) | **Department of Applied Science** | **Haldia Institute of Technology (HIT), India**  
 🎓 Ph.D. in Chemistry | **Indian Association for the Cultivation of Science** | **University of Calcutta**  
 
+🌍 **Postdoctoral Research Experience:**
+
+* **Weizmann Institute of Science, Israel** (with Prof. Eli Pollak)
+* **University of Waterloo, Canada** (with Prof. Pierre-Nicholas Roy)
+
 ---
 
 ## 🌌 About Me
