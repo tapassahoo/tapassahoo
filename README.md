@@ -45,19 +45,28 @@ I am a **theoretical and computational chemist** with expertise in **quantum mol
 
 ## 🎯 Teaching Experience
 
-### 📚 Postgraduate (M.Sc. Chemistry)
-- Quantum Mechanics  
-- Chemical Kinetics  
-- Thermodynamics  
-- Electrochemistry  
+### 📚 Postgraduate Teaching (M.Sc. Chemistry) — *NIT Raipur*
 
-### 🎓 Undergraduate (B.Tech)
-- Applied Chemistry  
-- Environment & Ecology
-- Atomic Structure
-- Chemical Bonding
-- Thermodynamics
-- Water Chemistry
+* Quantum Mechanics
+* Chemical Kinetics
+* Thermodynamics
+* Electrochemistry
+
+### 🎓 Undergraduate Teaching (B.Tech.)
+
+**🔹 NIT Raipur**
+
+* Applied Chemistry
+* Environment and Ecology
+
+**🔹 Haldia Institute of Technology**
+
+* Atomic Structure
+* Chemical Bonding
+* Thermodynamics
+* Water Treatment
+* Organic Spectroscopy
+* Electrochemistry and Corrosion
 
 ---
 
