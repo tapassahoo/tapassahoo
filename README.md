@@ -62,11 +62,18 @@ I am a **theoretical and computational chemist** with expertise in **quantum mol
 **🔹 Haldia Institute of Technology**
 
 * Atomic Structure
-* Chemical Bonding
+* Chemical bonding
+* Coordination Chemistry
 * Thermodynamics
-* Water Treatment
-* Organic Spectroscopy
 * Electrochemistry and Corrosion
+* Chemical Kinetics
+* Organic Spectroscopy: UV-Vis Spectroscopy, IR Spectroscopy, NMR Spectroscopy
+* Water Treatment
+
+### 🧪 Laboratory Teaching
+
+* **PG:** Advanced Laboratory in Physical Chemistry
+* **UG (Haldia Institute of Technology):** Experimental estimation of water quality parameters, including hardness, dissolved oxygen (DO), chloride ion content, pH, and conductometric titration
 
 ---
 
