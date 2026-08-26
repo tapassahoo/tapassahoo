@@ -1,29 +1,37 @@
-# ⚡ **[Dr. Tapas Sahoo](https://vidwan.inflibnet.ac.in/profile/698247)**   
+# ⚡ **[Dr. Tapas Sahoo](https://vidwan.inflibnet.ac.in/profile/698247)**
 
-🚀 **Quantum Molecular Dynamics | Computational Chemistry | HPC Simulations**  
+🔬 **Assistant Professor of Chemistry**  
+**Department of Applied Science & Humanities**  
+**Haldia Institute of Technology (HIT), Haldia, India**
 
-🔬 Assistant Professor (Chemistry) | **Department of Applied Science** | **Haldia Institute of Technology (HIT), India**  
-🎓 Ph.D. in Chemistry under the supervision of Professor Professor Satrajit Adhikari | **Indian Association for the Cultivation of Science** | **University of Calcutta**
+🎓 **Ph.D. in Chemistry (Physical Chemistry)**  
+**University of Calcutta**  
+*Supervisor: Prof. Satrajit Adhikari*, **Indian Association for the Cultivation of Science**
 
-🌍 **Postdoctoral Research Experience:**
+### 🌍 Postdoctoral Research Experience
 
-* **Weizmann Institute of Science, Israel** (with Prof. Eli Pollak)
-* **University of Waterloo, Canada** (with Prof. Pierre-Nicholas Roy)
+🇮🇱 **Weizmann Institute of Science, Israel**  
+*Research with Prof. Eli Pollak*
 
----
+🇨🇦 **University of Waterloo, Canada**  
+*Research with Prof. Pierre-Nicholas Roy*
 
-## 🌌 About Me
-I am a **theoretical and computational chemist** with expertise in **quantum molecular dynamics**, **high-performance computing (HPC)**, and **entanglement entropy**. My work focuses on **Path Integral Monte Carlo (PIMC)**, **quantum effects in molecular systems**, **nuclear spin symmetries**, and the development of **computational algorithms** for large-scale molecular simulations.
+### 🔬 Research Interests
 
----
+- Quantum Molecular Dynamics
+- Computational Chemistry
+- Mathematical Modelling
+- Algorithm Development
+- High-Performance Computing
+- Quantum Statistical Mechanics
+- Molecular Simulations
 
-## 🔬 Research Interests  
-✅ **Quantum Molecular Dynamics** – Many-body interactions | Entanglement entropy  
-✅ **Computational Chemistry** – Molecular simulations | Electronic structure calculations  
-✅ **HPC & Parallel Computing** – OpenMP | MPI | CUDA | Large-scale simulations  
-✅ **Path Integral Methods** – Quantum ground-state properties | Nuclear spin effects  
+### 🎓 Academic Background
 
----
+**Indian Association for the Cultivation of Science (IACS), Kolkata**  
+**University of Calcutta, Kolkata**
+
+📚 **Research Focus:** Development of theoretical and computational methodologies for understanding the quantum dynamics, statistical mechanics, and thermodynamic properties of molecular systems.
 
 ## 🎓 Academic Positions  
 
