@@ -3,7 +3,7 @@
 🚀 **Quantum Molecular Dynamics | Computational Chemistry | HPC Simulations**  
 
 🔬 Assistant Professor (Chemistry) | **Department of Applied Science** | **Haldia Institute of Technology (HIT), India**  
-🎓 Ph.D. in Chemistry | **Indian Association for the Cultivation of Science** | **University of Calcutta**  
+🎓 Ph.D. in Chemistry under the supervision of Professor Professor Satrajit Adhikari | **Indian Association for the Cultivation of Science** | **University of Calcutta**
 
 🌍 **Postdoctoral Research Experience:**
 
@@ -74,6 +74,7 @@ I am a **theoretical and computational chemist** with expertise in **quantum mol
 * Chemical Kinetics
 * Organic Spectroscopy: UV-Vis Spectroscopy, IR Spectroscopy, NMR Spectroscopy
 * Water Treatment
+* Computational Chemistry
 
 ### 🧪 Laboratory Teaching
 
@@ -109,6 +110,7 @@ I am a **theoretical and computational chemist** with expertise in **quantum mol
 
 ## 📬 Get in Touch  
 📧 **tapascuchem@gmail.com** 
+📧 **tapas.sahoo@hithaldia.ac.in** 
 📌 **[GitHub](https://github.com/tapassahoo)**  
 
 ---
