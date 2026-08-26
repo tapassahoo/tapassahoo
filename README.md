@@ -1,7 +1,7 @@
 # ⚡ **[Dr. Tapas Sahoo](https://vidwan.inflibnet.ac.in/profile/698247)**
 
-🔬 **Assistant Professor of Chemistry**  
-**Department of Applied Science & Humanities**  
+🔬 **Assistant Professor of Chemistry** 
+**Department of Applied Science & Humanities** 
 **Haldia Institute of Technology (HIT), Haldia, India**
 
 🎓 **Ph.D. in Chemistry (Physical Chemistry)**  
@@ -25,11 +25,6 @@
 - High-Performance Computing
 - Quantum Statistical Mechanics
 - Molecular Simulations
-
-### 🎓 Academic Background
-
-**Indian Association for the Cultivation of Science (IACS), Kolkata**  
-**University of Calcutta, Kolkata**
 
 📚 **Research Focus:** Development of theoretical and computational methodologies for understanding the quantum dynamics, statistical mechanics, and thermodynamic properties of molecular systems.
 
