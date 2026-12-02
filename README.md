@@ -1,127 +1,155 @@
-# ⚡ **[Dr. Tapas Sahoo](https://vidwan.inflibnet.ac.in/profile/698247)**
+# Dr. Tapas Sahoo
+### Assistant Professor | Theoretical & Computational Chemistry
 
-🔬 **Assistant Professor of Chemistry** 
-**Department of Applied Science & Humanities** 
-**Haldia Institute of Technology (HIT), Haldia, India**
+**Department of Applied Science & Humanities**  
+**Haldia Institute of Technology, Haldia, West Bengal, India**
 
-🎓 **Ph.D. in Chemistry (Physical Chemistry)**  
-**University of Calcutta**  
-*Supervisor: Prof. Satrajit Adhikari*, **Indian Association for the Cultivation of Science**
+[VIDWAN](https://vidwan.inflibnet.ac.in/profile/698247) · [Google Scholar](https://scholar.google.com/citations?hl=en&user=543UGZsAAAAJ) · [Scopus](https://www.scopus.com/authid/detail.uri?authorId=38362202800) · [ResearchGate](https://www.researchgate.net/profile/Tapas-Sahoo-5/research) · [ORCID](https://orcid.org/0000-0001-8524-2268) · [GitHub](https://github.com/tapassahoo)
 
-### 🌍 Postdoctoral Research Experience
+---
 
-🇮🇱 **Weizmann Institute of Science, Israel**  
-*Research with Prof. Eli Pollak*
+## About
 
-🇨🇦 **University of Waterloo, Canada**  
-*Research with Prof. Pierre-Nicholas Roy*
+I am an Assistant Professor of Chemistry at Haldia Institute of Technology, India, with a Ph.D. in Physical Chemistry from the University of Calcutta. My academic and research experience includes postdoctoral appointments at the **Weizmann Institute of Science, Israel**, and the **University of Waterloo, Canada**, along with research experience at the **S. N. Bose National Centre for Basic Sciences, India**.
 
-### 🔬 Research Interests
+My research lies at the intersection of theoretical chemistry, quantum mechanics, and computational physics. I am particularly interested in developing mathematical and computational methodologies to investigate quantum dynamics, quantum statistical mechanics, and the thermodynamic properties of molecular systems.
 
-- Quantum Molecular Dynamics
+## Research Interests
+
+- **Quantum Molecular Dynamics:** Quantum dynamics of molecular systems and molecular scattering.
+- **Computational Chemistry:** Electronic structure theory and molecular modelling.
+- **Quantum Statistical Mechanics:** Quantum thermodynamics and statistical properties of molecular systems.
+- **Path Integral Methods:** Path Integral Monte Carlo (PIMC) and Path Integral Ground State (PIGS) approaches.
+- **Quantum Confinement:** Rotational and translational quantum behaviour in confined systems.
+- **Mathematical Modelling:** Development of numerical methods and computational algorithms.
+- **High-Performance Computing:** Parallel algorithms and scientific simulations.
+
+## Academic Appointments
+
+| Institution | Position | Period |
+|:---|:---|:---:|
+| Haldia Institute of Technology, India | Assistant Professor | 2026–Present |
+| National Institute of Technology Raipur, India | Temporary Faculty | 2024–2026 |
+| S. N. Bose National Centre for Basic Sciences, India | Postdoctoral Research Associate-III | 2022–2023 |
+| University of Waterloo, Canada | Postdoctoral Fellow | 2016–2021 |
+| Weizmann Institute of Science, Israel | Postdoctoral Fellow | 2014–2016 |
+
+## Education
+
+| Qualification | Institution | Year |
+|:---|:---|:---:|
+| Ph.D. in Physical Chemistry | University of Calcutta | 2015 |
+| CSIR-UGC NET (JRF), Chemical Sciences | University of Calcutta | 2008, 2009 |
+| M.Sc. in Physical Chemistry | University of Calcutta | 2008 |
+| B.Sc. (Honours) in Chemistry | Ramakrishna Mission Vivekananda Centenary College | 2006 |
+
+**Doctoral Research:** Surface temperature effect on molecule–surface scattering processes and reactive scattering for triatomic systems.
+
+**Ph.D. Supervisor:** Prof. Satrajit Adhikari, Indian Association for the Cultivation of Science, Kolkata.
+
+## Teaching Experience
+
+### Postgraduate – M.Sc. Chemistry
+- Quantum Mechanics
+- Chemical Kinetics
+- Thermodynamics
+- Electrochemistry
+
+### Undergraduate – B.Tech.
+- Atomic Structure and Chemical Bonding
+- Coordination Chemistry
+- Thermodynamics and Chemical Kinetics
+- Electrochemistry and Corrosion
+- Organic Spectroscopy (UV–Vis, IR and NMR)
+- Water Treatment
+- Environment and Ecology
 - Computational Chemistry
-- Mathematical Modelling
-- Algorithm Development
-- High-Performance Computing
-- Quantum Statistical Mechanics
-- Molecular Simulations
 
-📚 **Research Focus:** Development of theoretical and computational methodologies for understanding the quantum dynamics, statistical mechanics, and thermodynamic properties of molecular systems.
+### Laboratory Courses
+- Advanced Physical Chemistry Laboratory
+- Water Quality Analysis: Hardness, Dissolved Oxygen, Chloride Content, pH and Conductometric Titration
 
-## 🎓 Academic Positions  
+## Computational & Technical Expertise
 
-| Institution | Position | Duration |
-|------------|----------|----------|
-| **🇮🇳 Haldia Institute of Technology, India** | Assistant Professor | 2026 –  |
-| **🇮🇳 NIT Raipur, India** | Temporary Faculty | 2024 – 2026 |
-| **🇮🇳 S. N. Bose National Centre, India** | Postdoctoral Research Associate-III | 2022 – 2023 |
-| **🇨🇦 University of Waterloo, Canada** | Postdoctoral Fellow | 2016 – 2021 |
-| **🇮🇱 Weizmann Institute of Science, Israel** | Postdoctoral Fellow | 2014 – 2016 |
+| Area | Languages / Tools |
+|:---|:---|
+| Programming | FORTRAN, Python, C++, Julia, Bash |
+| Parallel Computing | OpenMP, MPI, CUDA |
+| Quantum Chemistry | ORCA, PySCF |
+| Molecular Dynamics | MoRiBS, MCTDH |
+| Molecular Visualization | VMD, Avogadro |
+| Data Visualization | Matplotlib, Gnuplot |
+| Web Technologies | HTML, CSS, JavaScript |
+| Scientific Documentation | LaTeX, PGF/TikZ, LyX |
 
----
+## Selected Research Projects
 
-## 🎓 Education  
+**1. Quantum Rotors in External Electric Fields**
 
-| Degree | Institution | Year |
-|--------|------------|------|
-| **Ph.D. in Physical Chemistry** | Indian Association for the Cultivation of Science, University of Calcutta | 2015 |
-| **CSIR NET JRF in Chemical Sciences**| University of Calcutta | 2008 and 2009|
-| **M.Sc. in Chemistry (Physical)** | University of Calcutta | 2008 |
-| **B.Sc. (Hons) in Chemistry** | Ramakrishna Mission Vivekananda Centenary College | 2006 |
+Exact diagonalization of rotational Hamiltonians to investigate the thermodynamic and orientational properties of polar linear rigid rotors under external electric fields.
 
----
+**2. Quantum Statistical Mechanics of Confined Molecular Systems**
 
-## 🎯 Teaching Experience
+Development of Path Integral Monte Carlo and Path Integral Ground State methodologies for studying quantum behaviour in confined molecular systems.
 
-### 📚 Postgraduate Teaching (M.Sc. Chemistry) — *NIT Raipur*
+**3. Quantum Entanglement in Molecular Systems**
 
-* Quantum Mechanics
-* Chemical Kinetics
-* Thermodynamics
-* Electrochemistry
+Investigation of quantum correlations and entanglement properties in molecular and confined quantum systems.
 
-### 🎓 Undergraduate Teaching (B.Tech.)
+**4. Molecular Conformational Energy Landscapes**
 
-**🔹 NIT Raipur**
+Computational investigation of molecular structures, torsional potentials, and conformational energetics using electronic structure methods.
 
-* Applied Chemistry
-* Environment and Ecology
+## Selected Presentation
 
-**🔹 Haldia Institute of Technology**
+**From Energy and Structure to Entanglement in Confined Molecular Systems**
 
-* Atomic Structure
-* Chemical bonding
-* Coordination Chemistry
-* Thermodynamics
-* Electrochemistry and Corrosion
-* Chemical Kinetics
-* Organic Spectroscopy: UV-Vis Spectroscopy, IR Spectroscopy, NMR Spectroscopy
-* Water Treatment
-* Computational Chemistry
+[View Presentation (PDF)](https://github.com/tapassahoo/Academic-Writting/blob/master/write-ups-for-academic-position/presentation/talk-at-HIT.pdf)
 
-### 🧪 Laboratory Teaching
+## Publications & Academic Profiles
 
-* **PG:** Advanced Laboratory in Physical Chemistry
-* **UG (Haldia Institute of Technology):** Experimental estimation of water quality parameters, including hardness, dissolved oxygen (DO), chloride ion content, pH, and conductometric titration
+My research publications and academic activities can be accessed through the following platforms:
 
----
+- [Google Scholar](https://scholar.google.com/citations?hl=en&user=543UGZsAAAAJ)
+- [Scopus Author Profile](https://www.scopus.com/authid/detail.uri?authorId=38362202800)
+- [ResearchGate](https://www.researchgate.net/profile/Tapas-Sahoo-5/research)
+- [ORCID](https://orcid.org/0000-0001-8524-2268)
+- [VIDWAN](https://vidwan.inflibnet.ac.in/profile/698247)
 
-## 💻 Technical Skills  
-💡 **Programming and Scripting:** FORTRAN | Python | C++ | Julia | Bash  
-💡 **Web Development:** HTML | CSS | JavaScript  
-💡 **High-Performance and Scientific Computing:** OpenMP | MPI | CUDA | Quantum Chemistry Packages  
-💡 **Scientific Software:** PySCF | ORCA | MoRiBS | MCTDH | VMD | Avgadro  
-💡 **Data Visualization:** Gnuplot | Matplotlib | Avogadro | VMD  
-💡 **Technical Documentation:** LaTeX | PGF/TikZ | LyX
 
----
+## GitHub Activity
 
-## 📄 Publications & Profiles  
-🧑‍🔬 **[VIDWAN Profile](https://vidwan.inflibnet.ac.in/profile/698247)**   
-📚 **[Google Scholar](https://scholar.google.com/citations?hl=en&user=543UGZsAAAAJ)**  
-🔬 **[Scopus](https://www.scopus.com/authid/detail.uri?authorId=38362202800)**  
-📖 **[ResearchGate](https://www.researchgate.net/profile/Tapas-Sahoo-5/research)**  
-🧑‍🔬 **[ORCiD](https://orcid.org/0000-0001-8524-2268)**  
+<p align="center">
+  <img
+    src="https://github-readme-stats.vercel.app/api?username=tapassahoo&show_icons=true&theme=tokyonight&hide_border=true"
+    height="170"
+    alt="GitHub Statistics"
+  />
+  <img
+    src="https://github-readme-stats.vercel.app/api/top-langs/?username=tapassahoo&layout=compact&theme=tokyonight&hide_border=true"
+    height="170"
+    alt="Most Used Languages"
+  />
+</p>
 
----
+<p align="center">
+  <img
+    src="https://streak-stats.demolab.com?user=tapassahoo&theme=tokyonight&hide_border=true"
+    alt="GitHub Contribution Streak"
+  />
+</p>
 
-## 🎤 Selected Talks & Conferences  
-🎙️ **"From Energy and Structure to Entanglement in Confined Molecular Systems"**  
-📄 **[View Presentation](https://github.com/tapassahoo/Academic-Writting/blob/master/write-ups-for-academic-position/presentation/talk-at-HIT.pdf)**  
+
+## Contact
+
+**Email:**  
+[tapascuchem@gmail.com](mailto:tapascuchem@gmail.com)  
+[tapas.sahoo@hithaldia.ac.in](mailto:tapas.sahoo@hithaldia.ac.in)
+
+**GitHub:** [github.com/tapassahoo](https://github.com/tapassahoo)
 
 ---
 
-## 📬 Get in Touch  
-📧 **tapascuchem@gmail.com** 
-📧 **tapas.sahoo@hithaldia.ac.in** 
-📌 **[GitHub](https://github.com/tapassahoo)**  
-
----
-<!-- 
-### ✨ Why This Version?  
-✔️ **Professional & Structured** – Clearly organized sections  
-✔️ **Visually Engaging** – Emojis & highlights for readability  
-✔️ **GitHub-Optimized** – Best formatting for profile visibility  
--->
-
-🔗 Let’s connect and explore the quantum world together! 🚀  
+<p align="center">
+  *Advancing theoretical and computational approaches to understanding molecular systems through quantum mechanics, statistical physics, and scientific computing.*
+</p>
