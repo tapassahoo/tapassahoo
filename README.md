@@ -116,30 +116,6 @@ My research publications and academic activities can be accessed through the fol
 - [ORCID](https://orcid.org/0000-0001-8524-2268)
 - [VIDWAN](https://vidwan.inflibnet.ac.in/profile/698247)
 
-
-## GitHub Activity
-
-<p align="center">
-  <img
-    src="https://github-readme-stats.vercel.app/api?username=tapassahoo&show_icons=true&theme=tokyonight&hide_border=true"
-    height="170"
-    alt="GitHub Statistics"
-  />
-  <img
-    src="https://github-readme-stats.vercel.app/api/top-langs/?username=tapassahoo&layout=compact&theme=tokyonight&hide_border=true"
-    height="170"
-    alt="Most Used Languages"
-  />
-</p>
-
-<p align="center">
-  <img
-    src="https://streak-stats.demolab.com?user=tapassahoo&theme=tokyonight&hide_border=true"
-    alt="GitHub Contribution Streak"
-  />
-</p>
-
-
 ## Contact
 
 **Email:**  
